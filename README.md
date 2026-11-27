@@ -57,3 +57,16 @@ Weather is classified as:
 3. Run python analysis.py to make the charts, which are saved in the charts folder
 4. Run python menu.py to use the menu
 
+## Using the menu
+When you run menu.py you can choose:
+
+1. Run a SQL query
+2. View a chart
+3. Filter journeys by stop, weather, day and a minimum percentage
+4. See summary statistics
+5. Add a new journey
+0. Quit
+<img width="693" height="201" alt="image" src="https://github.com/user-attachments/assets/1cbb2f3a-9102-4508-9ce8-c245ad61b671" />
+
+
+
