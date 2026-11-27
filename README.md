@@ -68,5 +68,22 @@ When you run menu.py you can choose:
 0. Quit
 <img width="693" height="201" alt="image" src="https://github.com/user-attachments/assets/1cbb2f3a-9102-4508-9ce8-c245ad61b671" />
 
+## Findings
+
+On average, 55.4% of passengers were on their phones. The lowest journey was 45.2% and the highest was 90.3%.
+
+
+### 1. Crowding.
+This was the strongest pattern in the data. As the tram became more crowded, a smaller percentage of passengers used their phones. The correlation was -0.37, showing a moderate negative relationship. Even after removing the three unusually high journeys, the correlation remained at -0.32, so i think this pattern is genuine.
+
+### 2. Weather
+Phone usage was 53.0% on dry days, 55.4% on rainy days, and 58.4% on cloudy days. The cloudy average is higher mainly because of the results from 3 November. Without that day, the cloudy average falls to 54.4%. Overall, the differences between weather conditions were small, so weather doesnt appear to have a strong effect on phone usage.
+
+### 3. Days of the week
+Monday had the lowest percentage of phone users at 51.4%, while Tuesday had the highest at 60.4%. Tuesday's result was strongly affected by the unusually high values recorded on 3 November. Removing that day lowers Tuesday to 54.4%. Monday remained the lowest, which may suggest that people are slightly less likely to use their phones on Mondays
+
+### 4. Over Time
+There is no clear trend over the month. There are two spikes, on 3 November and 20 November.
+
 
 
