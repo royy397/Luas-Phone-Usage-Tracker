@@ -50,3 +50,8 @@ Weather is classified as:
 - **Dry** – No rain and mostly clear conditions
 - **Cloudy** – Overcast or mostly cloudy conditions without rain
 - **Rain** – Any visible rainfall during the observation period
+
+## Description of project
+travel on the Luas to and from college most weekdays. I wanted to know how many of the people around me are on their phones, so I counted. On each journey I counted how many passengers were using a phone and how many passengers there were in total. I also wrote down the date, day, time, stop, line and weather.
+
+I collected 84 rows over 21 weekdays, from 22 October 2026 to 20 November 2026. Every number in my dataset was counted by me, by eye, and written down for the day.
