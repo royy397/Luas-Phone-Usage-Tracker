@@ -19,3 +19,34 @@ After I had my data I added three more:
 5. Does the line or the stop make a difference?
 6. Did phone usage change over the month?
 
+# Data Dictionary
+
+| Column | Type | Units | How I Measure It |
+|---------|---------|---------|---------|
+| `date` | Text | YYYY MM DD | The date of the journey. |
+| `day` | Text | Monday to Friday | The day of the week. |
+| `time` | Text | 24-hour format (HH:MM) | The time I carried out the count, recorded from my phone. |
+| `luas_stop` | Text | Name of stop | The Luas stop where the count was taken. |
+| `line` | Text | Red or Green | The Luas line that the stop belongs to. |
+| `people_on_phones` | Whole Number | People | Number of passengers visibly using a mobile phone during the observation. This includes passengers actively looking at, typing on, or holding a phone for use. |
+| `total_passengers` | Whole Number | People | Total number of passengers observed on the tram at the time of the count, including both seated and standing passengers. |
+| `weather` | Text | Dry, Cloudy, or Rain | Weather conditions recorded at the beginning of the journey. If conditions changed during the journey, the weather at the start was recorded. |
+
+## Notes
+
+### People on Phones
+A passenger is counted as using a phone if they are:
+- Looking at their phone screen
+- Typing or scrolling on their phone
+- Making or receiving a phone call
+
+### Total Passengers
+The count includes:
+- Seated passengers
+- Standing passengers
+
+### Weather
+Weather is classified as:
+- **Dry** – No rain and mostly clear conditions
+- **Cloudy** – Overcast or mostly cloudy conditions without rain
+- **Rain** – Any visible rainfall during the observation period
