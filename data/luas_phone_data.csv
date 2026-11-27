@@ -1,85 +1,86 @@
 date,day,time,luas_stop,line,people_on_phones,total_passengers,weather
-2026-10-22,Thursday,08:40,Tallaght,Green,14,28,Dry
+2026-10-22,Thursday,08:40,Tallaght,Red,14,28,Dry
 2026-10-22,Thursday,08:52,Broombridge,Green,15,30,Dry
-2026-10-22,Thursday,16:20,Brides Glen,Red,21,40,Dry
+2026-10-22,Thursday,16:20,Brides Glen,Green,21,40,Dry
 2026-10-22,Thursday,16:35,Connolly,Red,19,37,Dry
-2026-10-23,Friday,09:15,Saggart,Green,19,33,Rain
+2026-10-23,Friday,09:15,Saggart,Red,19,33,Rain
 2026-10-23,Friday,09:28,Broombridge,Green,18,31,Rain
-2026-10-23,Friday,17:05,Sandyford,Red,24,45,Rain
+2026-10-23,Friday,17:05,Sandyford,Green,24,45,Rain
 2026-10-23,Friday,17:22,The Point,Red,22,42,Dry
-2026-10-26,Monday,08:25,Tallaght,Green,16,31,Dry
+2026-10-26,Monday,08:25,Tallaght,Red,16,31,Dry
 2026-10-26,Monday,08:36,Broombridge,Green,17,33,Dry
-2026-10-26,Monday,17:55,Brides Glen,Red,23,43,Dry
+2026-10-26,Monday,17:55,Brides Glen,Green,23,43,Dry
 2026-10-26,Monday,18:08,The Point,Red,21,40,Dry
-2026-10-27,Tuesday,09:40,Saggart,Green,21,35,Rain
+2026-10-27,Tuesday,09:40,Saggart,Red,21,35,Rain
 2026-10-27,Tuesday,09:53,Broombridge,Green,22,37,Rain
-2026-10-27,Tuesday,18:10,Sandyford,Red,28,48,Rain
+2026-10-27,Tuesday,18:10,Sandyford,Green,28,48,Rain
 2026-10-27,Tuesday,18:27,Connolly,Red,24,43,Rain
-2026-10-28,Wednesday,08:50,Tallaght,Green,17,30,Cloudy
+2026-10-28,Wednesday,08:50,Tallaght,Red,17,30,Cloudy
 2026-10-28,Wednesday,09:04,Broombridge,Green,18,32,Rain
-2026-10-28,Wednesday,16:35,Brides Glen,Red,22,42,Cloudy
+2026-10-28,Wednesday,16:35,Brides Glen,Green,22,42,Cloudy
 2026-10-28,Wednesday,16:47,Connolly,Red,20,39,Cloudy
-2026-10-29,Thursday,10:20,Saggart,Green,18,32,Cloudy
+2026-10-29,Thursday,10:20,Saggart,Red,18,32,Cloudy
 2026-10-29,Thursday,10:37,Broombridge,Green,19,34,Dry
-2026-10-29,Thursday,17:30,Sandyford,Red,24,44,Cloudy
+2026-10-29,Thursday,17:30,Sandyford,Green,24,44,Cloudy
 2026-10-29,Thursday,17:45,The Point,Red,22,40,Dry
-2026-11-02,Monday,08:35,Tallaght,Green,19,42,Dry
+2026-11-02,Monday,08:35,Tallaght,Red,19,42,Dry
 2026-11-02,Monday,08:48,Broombridge,Green,21,44,Dry
-2026-11-02,Monday,17:20,Brides Glen,Red,24,51,Rain
+2026-11-02,Monday,17:20,Brides Glen,Green,24,51,Rain
 2026-11-02,Monday,17:34,The Point,Red,22,48,Rain
-2026-11-03,Tuesday,11:22,Saggart,Green,24,29,Cloudy
+2026-11-03,Tuesday,11:22,Saggart,Red,24,29,Cloudy
 2026-11-03,Tuesday,11:35,Broombridge,Green,23,27,Cloudy
-2026-11-03,Tuesday,17:18,Sandyford,Red,25,35,Cloudy
+2026-11-03,Tuesday,17:18,Sandyford,Green,25,35,Cloudy
 2026-11-03,Tuesday,17:34,Connolly,Red,22,30,Cloudy
-2026-11-04,Wednesday,08:41,Tallaght,Green,18,29,Dry
+2026-11-04,Wednesday,08:41,Tallaght,Red,18,29,Dry
 2026-11-04,Wednesday,08:54,Broombridge,Green,19,31,Dry
-2026-11-04,Wednesday,13:42,Brides Glen,Red,18,31,Cloudy
+2026-11-04,Wednesday,13:42,Brides Glen,Green,18,31,Cloudy
 2026-11-04,Wednesday,13:55,The Point,Red,16,27,Dry
-2026-11-05,Thursday,08:37,Saggart,Green,17,31,Cloudy
+2026-11-05,Thursday,08:37,Saggart,Red,17,31,Cloudy
 2026-11-05,Thursday,08:49,Broombridge,Green,18,33,Cloudy
-2026-11-05,Thursday,18:21,Sandyford,Red,23,40,Cloudy
+2026-11-05,Thursday,18:21,Sandyford,Green,23,40,Cloudy
 2026-11-05,Thursday,18:35,The Point,Red,21,36,Dry
-2026-11-06,Friday,08:36,Tallaght,Green,12,23,Dry
+2026-11-06,Friday,08:36,Tallaght,Red,12,23,Dry
 2026-11-06,Friday,08:48,Broombridge,Green,13,25,Cloudy
-2026-11-06,Friday,13:22,Brides Glen,Red,16,30,Dry
+2026-11-06,Friday,13:22,Brides Glen,Green,16,30,Dry
 2026-11-06,Friday,13:39,The Point,Red,14,27,Dry
-2026-11-09,Monday,12:31,Tallaght,Green,28,52,Dry
+2026-11-09,Monday,12:31,Tallaght,Red,28,52,Dry
 2026-11-09,Monday,12:45,Broombridge,Green,27,49,Dry
-2026-11-09,Monday,17:38,Brides Glen,Red,32,59,Dry
+2026-11-09,Monday,17:38,Brides Glen,Green,32,59,Dry
 2026-11-09,Monday,17:45,Connolly,Red,30,55,Dry
-2026-11-10,Tuesday,09:40,Saggart,Green,24,47,Rain
+2026-11-10,Tuesday,09:40,Saggart,Red,24,47,Rain
 2026-11-10,Tuesday,09:53,Broombridge,Green,25,49,Rain
-2026-11-10,Tuesday,16:40,Sandyford,Red,29,56,Rain
+2026-11-10,Tuesday,16:40,Sandyford,Green,29,56,Rain
 2026-11-10,Tuesday,16:46,Connolly,Red,26,50,Rain
-2026-11-11,Wednesday,08:21,Tallaght,Green,22,44,Dry
+2026-11-11,Wednesday,08:21,Tallaght,Red,22,44,Dry
 2026-11-11,Wednesday,08:31,Broombridge,Green,23,46,Rain
-2026-11-11,Wednesday,12:10,Brides Glen,Red,22,45,Dry
+2026-11-11,Wednesday,12:10,Brides Glen,Green,22,45,Dry
 2026-11-11,Wednesday,12:26,Connolly,Red,20,42,Cloudy
-2026-11-12,Thursday,08:19,Saggart,Green,34,61,Rain
+2026-11-12,Thursday,08:19,Saggart,Red,34,61,Rain
 2026-11-12,Thursday,08:33,Broombridge,Green,26,44,Rain
-2026-11-12,Thursday,17:25,Sandyford,Red,31,58,Rain
+2026-11-12,Thursday,17:25,Sandyford,Green,31,58,Rain
 2026-11-12,Thursday,17:32,Connolly,Red,29,54,Rain
-2026-11-13,Friday,09:10,Saggart,Green,15,26,Cloudy
+2026-11-13,Friday,09:10,Saggart,Red,15,26,Cloudy
 2026-11-13,Friday,09:20,Broombridge,Green,17,29,Cloudy
-2026-11-13,Friday,11:44,Brides Glen,Red,22,41,Cloudy
+2026-11-13,Friday,11:44,Brides Glen,Green,22,41,Cloudy
 2026-11-13,Friday,11:53,The Point,Red,20,37,Cloudy
-2026-11-16,Monday,12:18,Tallaght,Green,24,46,Cloudy
+2026-11-16,Monday,12:18,Tallaght,Red,24,46,Cloudy
 2026-11-16,Monday,12:31,Broombridge,Green,25,48,Cloudy
-2026-11-16,Monday,17:41,Brides Glen,Red,30,57,Cloudy
+2026-11-16,Monday,17:41,Brides Glen,Green,30,57,Cloudy
 2026-11-16,Monday,17:53,Connolly,Red,28,53,Cloudy
-2026-11-17,Tuesday,09:18,Saggart,Green,21,39,Rain
+2026-11-17,Tuesday,09:18,Saggart,Red,21,39,Rain
 2026-11-17,Tuesday,09:31,Broombridge,Green,22,41,Rain
-2026-11-17,Tuesday,16:52,Sandyford,Red,27,51,Rain
+2026-11-17,Tuesday,16:52,Sandyford,Green,27,51,Rain
 2026-11-17,Tuesday,17:06,Connolly,Red,25,47,Rain
-2026-11-18,Wednesday,09:07,Tallaght,Green,20,40,Dry
+2026-11-18,Wednesday,09:07,Tallaght,Red,20,40,Dry
 2026-11-18,Wednesday,09:19,Broombridge,Green,21,42,Dry
-2026-11-18,Wednesday,12:18,Brides Glen,Red,19,38,Dry
+2026-11-18,Wednesday,12:18,Brides Glen,Green,19,38,Dry
 2026-11-18,Wednesday,12:31,Connolly,Red,18,35,Dry
-2026-11-19,Thursday,08:22,Saggart,Green,25,46,Rain
+2026-11-19,Thursday,08:22,Saggart,Red,25,46,Rain
 2026-11-19,Thursday,08:35,Broombridge,Green,24,44,Rain
-2026-11-19,Thursday,17:28,Sandyford,Red,31,60,Rain
+2026-11-19,Thursday,17:28,Sandyford,Green,31,60,Rain
 2026-11-19,Thursday,17:42,The Point,Red,28,55,Rain
-2026-11-20,Friday,08:25,Saggart,Green,23,39,Cloudy
+2026-11-20,Friday,08:25,Saggart,Red,23,39,Cloudy
 2026-11-20,Friday,09:20,Broombridge,Green,17,29,Dry
-2026-11-20,Friday,11:44,Brides Glen,Red,28,45,Rain
+2026-11-20,Friday,11:44,Brides Glen,Green,28,45,Rain
 2026-11-20,Friday,11:53,The Point,Red,28,31,Rain
+
