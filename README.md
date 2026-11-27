@@ -51,3 +51,9 @@ Weather is classified as:
 - **Cloudy** – Overcast or mostly cloudy conditions without rain
 - **Rain** – Any visible rainfall during the observation period
 
+## Instruction for use
+Run python db.py to check the CSV and build the database (luas.db)
+Run python queries.py to see the SQL results
+Run python analysis.py to make the charts, which are saved in the charts folder
+Run python menu.py to use the menu
+
