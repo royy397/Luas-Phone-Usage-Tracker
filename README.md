@@ -26,9 +26,9 @@ After I had my data I added three more:
 | `date` | Text | YYYY MM DD | The date of the journey. |
 | `day` | Text | Monday to Friday | The day of the week. |
 | `time` | Text | 24-hour format (HH:MM) | The time I carried out the count, recorded from my phone. |
-| `luas_stop` | Text | Name of stop | The Luas stop where the count was taken. |
+| `luas_stop` | Text | Name of stop | The name of the luas. |
 | `line` | Text | Red or Green | The Luas line that the stop belongs to. |
-| `people_on_phones` | Whole Number | People | Number of passengers visibly using a mobile phone during the observation. This includes passengers actively looking at, typing on, or holding a phone for use. |
+| `people_on_phones` | Whole Number | People | Number of passengers visibly using a mobile phone during the observation. |
 | `total_passengers` | Whole Number | People | Total number of passengers observed on the tram at the time of the count, including both seated and standing passengers. |
 | `weather` | Text | Dry, Cloudy, or Rain | Weather conditions recorded at the beginning of the journey. If conditions changed during the journey, the weather at the start was recorded. |
 
