@@ -99,4 +99,14 @@ There is no clear trend over the month. There are two spikes, on 3 November and 
 | images | Screenshots and photos used as project evidence |
 | README.md | Project documentation and instructions |
 
+## References
+
+1. [Python SQLite Database Tutorial](https://www.youtube.com/watch?v=byHcYRpMgI4)
+2. [filtering: Pandas Tutorial](https://www.classcentral.com/classroom/youtube-pandas-tutorials-54939/612e06de6e647)
+3. [Pandas summary statistics](https://www.classcentral.com/course/youtube-python-pandas-tutorial-part-8-grouping-and-aggregating-analyzing-and-exploring-your-data-106158)
+4. [Matplotlib Tutorial](https://www.patreon.com/coreyms/posts/matplotlib-part-27554206)
+5. [Matplotlib Tutorials - Class Central](https://www.classcentral.com/classroom/youtube-matplotlib-tutorials-54914/612e060e7c67d)
+6. [Matplotlib Tutorials](https://classcentral.com/classroom/youtube-matplotlib-tutorials-54914)
+7. [Pandas Tutorials](https://classcentral.com/classroom/youtube-pandas-tutorials-54939)
+
 
