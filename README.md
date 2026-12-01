@@ -109,4 +109,22 @@ There is no clear trend over the month. There are two spikes, on 3 November and 
 6. [Matplotlib Tutorials](https://classcentral.com/classroom/youtube-matplotlib-tutorials-54914)
 7. [Pandas Tutorials](https://classcentral.com/classroom/youtube-pandas-tutorials-54939)
 
+8. ## What I Learned
+
+- I learned how to pick the right chart for different types of data. Bar charts work well for comparing groups, scatter plots are useful for comparing two numeric values, and line charts are best for showing change over time.
+
+- I learned to check for outliers before trusting a pattern. Three very high-phone-use journeys on 3 November and 20 November made time of day, weather, and Tuesdays appear more important than they really were. When those outliers were removed, most of those differences became much smaller.
+
+- I learned how to build a menu system so that other people can explore the dataset without needing to edit the code themselves.
+
+- I learned how to load data into a SQLite database and validate it during the import process. This validation helped me catch an error where four stops had been assigned to the wrong Luas line.
+
+## What I Am Most Proud Of
+
+- I collected every data point myself by hand across 21 weekdays, resulting in a dataset of 84 journeys.
+
+- I kept outliers in the dataset and explained their impact instead of deleting them to make the results look better.
+
+- I built a complete project from start to finish, including the CSV dataset, SQLite database, pandas analysis, charts, and an interactive menu that can handle invalid user input.
+
 
