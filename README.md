@@ -7,6 +7,14 @@ This project investigates phone usage on the Luas using data collected during my
 
 The data is stored in a CSV file and is analysed using Python, Pandas, and SQLite. The aim of the project is to identify patterns and trends in passenger phone usage and determine whether factors such as time of day, weather conditions, destination, or day of the week have any effect on how often passengers use their phones.
 
+## How I collected the data
+<img width="3024" height="4032" alt="IMG_0883" src="https://github.com/user-attachments/assets/94face6f-fe22-4511-8909-9032fd90c62a" />
+<img width="3024" height="4032" alt="IMG_0870" src="https://github.com/user-attachments/assets/36f7012d-56dd-4067-9dd2-5125aaa7b88d" />
+<img width="3024" height="4032" alt="IMG_0882" src="https://github.com/user-attachments/assets/fd2469ad-34d6-4ef5-913d-aaa66f4ebe8e" />
+<img width="3024" height="4032" alt="IMG_0873" src="https://github.com/user-attachments/assets/84a990b6-c780-4fc8-9b48-11200568ea45" />
+
+
+
 ## Questions
 
 1. Does the time of day affect phone usage on the Luas?
